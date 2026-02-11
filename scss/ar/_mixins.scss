@@ -1,0 +1,47 @@
+@mixin gradient-bg($g) {
+  background: $g;
+  background-size: 200% 200%;
+}
+
+@mixin card-elev($shadow: 0 6px 18px rgba(12, 24, 50, 0.08)){
+  box-shadow: $shadow;
+  border-radius: 12px;
+}
+
+@mixin respond($break) {
+  @if $break == md {
+    @media (max-width: 768px) { @content; }
+  }
+}
+
+@mixin fade-in() {
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+@mixin slide-up() {
+  animation: slideUp 0.7s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@mixin slide-in-left() {
+  animation: slideInLeft 0.8s ease;
+}
+
+@mixin slide-in-right() {
+  animation: slideInRight 0.8s ease;
+}
+
+@mixin hover-lift() {
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  }
+}
+
+@mixin hover-glow() {
+  transition: all 0.3s ease;
+  &:hover {
+    box-shadow: 0 0 30px rgba(123, 97, 255, 0.4);
+  }
+}
+

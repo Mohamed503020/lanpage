@@ -1,0 +1,21 @@
+// Color palette inspired by the modern gradients
+$purple-1: #7b61ff;
+$pink-1: #ff6ec7;
+$blue-1: #00c6ff;
+$blue-2: #0072ff;
+$green-1: #34e89e;
+$green-2: #0f3443;
+$orange-1: #ff8a00;
+$orange-2: #e52e71;
+
+$text-dark: #0f1724;
+$muted: #6b7280;
+
+// Gradients
+$grad-primary: linear-gradient(135deg, $purple-1, $pink-1);
+$grad-blue: linear-gradient(135deg, $blue-1, $blue-2);
+$grad-green: linear-gradient(135deg, $green-1, $green-2);
+$grad-orange: linear-gradient(135deg, $orange-1, $orange-2);
+
+// Spacing
+$container-max: 1200px;
